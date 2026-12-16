@@ -23,13 +23,13 @@ jobs:
 
     - name: Install dependencies
       run: |  # we can use the pipe symbol to indicate that we want to run multiple commands in a single step
-        cd CICD-Labs/chapter4
+        cd cicd/CICD-Labs/chapter4
         pip install -r requirements.txt
         if [ -f requirements-dev.txt ]; then pip install -r requirements-dev.txt; fi
 
     - name: run tests
       run: |
-        cd CICD-Labs/chapter4
+        cd cicd/CICD-Labs/chapter4
         python -m unittest discover
 
     - name: notify success
