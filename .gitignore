@@ -1,2 +1,24 @@
-*.zip
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
 node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Secrets and big files
+.env
+*.pem
+*.zip
+
+# OS and editor noise
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
